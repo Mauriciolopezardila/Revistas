@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Actualización Científica - Biblioteca Clínica Montserrat</title>
+
+  <!-- CÓDIGO DE SEGUIMIENTO GOOGLE ANALYTICS / TAG -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TH3X8B8Q"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'GTM-TH3X8B8Q');
+
+    // Función para registrar qué revista o botón tocan
+    function registrarClic(nombreElemento) {
+      gtag('event', 'clic_biblioteca', {
+        'elemento': nombreElemento
+      });
+    }
+  </script>
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    body { background-color: #f4f4f6; padding: 20px 12px; display: flex; justify-content: center; }
+    
+    .card {
+      background: #ffffff;
+      width: 100%;
+      max-width: 600px;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    }
+
+    /* Encabezado Magenta */
+    .header {
+      background-color: #c9005c;
+      color: #ffffff;
+      text-align: center;
+      padding: 28px 20px;
+    }
+    .header .subtitle {
+      font-size: 12px;
+      letter-spacing: 1.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+      opacity: 0.95;
+    }
+    .header h1 {
+      font-size: 23px;
+      font-weight: 700;
+    }
+
+    /* Cuerpo */
+    .content { padding: 26px 24px 10px 24px; }
+    .intro {
+      color: #333333;
+      font-size: 15px;
+      line-height: 1.5;
+      margin-bottom: 22px;
+    }
+
+    /* Lista de revistas tipo acordeón */
+    details {
+      border-bottom: 1px solid #eeeeee;
+      padding: 14px 0;
+    }
+    details:last-of-type { border-bottom: none; }
+
+    summary {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      cursor: pointer;
+      gap: 16px;
+    }
+    summary::-webkit-details-marker { display: none; }
+
+    /* Cuadros de siglas */
+    .badge {
+      width: 56px;
+      height: 56px;
+      min-width: 56px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 11px;
+      letter-spacing: 0.5px;
+      text-align: center;
+    }
+    .magenta { background-color: #c9005c; }
+    .dark { background-color: #3f434a; }
+
+    .journal-title {
+      color: #222222;
+      font-weight: 700;
+      font-size: 15.5px;
+      line-height: 1.3;
+    }
+
+    /* Contenido desplegable (Sumario / Índice) */
+    .toc-box {
+      margin-top: 14px;
+      margin-left: 72px;
+      padding: 12px 14px;
+      background-color: #fafafa;
+      border-left: 3px solid #c9005c;
+      border-radius: 4px;
+      font-size: 14px;
+      color: #444;
+    }
+    .toc-box p { margin-bottom: 8px; font-weight: 600; color: #c9005c; }
+    .toc-box ul { padding-left: 18px; line-height: 1.5; }
+    .toc-box li { margin-bottom: 6px; }
+    .toc-link {
+      display: inline-block;
+      margin-top: 8px;
+      color: #c9005c;
+      font-weight: 700;
+      text-decoration: none;
+      font-size: 13px;
+    }
+
+    /* Botón Principal */
+    .cta-container {
+      text-align: center;
+      margin: 28px 0 24px 0;
+    }
+    .cta-button {
+      display: inline-block;
+      background-color: #c9005c;
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 15px;
+      padding: 15px 34px;
+      border-radius: 50px;
+      letter-spacing: 0.5px;
+      transition: background 0.2s;
+    }
+    .cta-button:hover { background-color: #a6004c; }
+
+    /* Pie de página */
+    .footer {
+      background-color: #f7f7f7;
+      border-top: 1px solid #ececec;
+      text-align: center;
+      padding: 20px;
+      color: #555555;
+      font-size: 13px;
+      line-height: 1.6;
+    }
+    .footer strong { color: #333333; }
+    .alert-btn {
+      display: inline-block;
+      margin-top: 12px;
+      background-color: #ff6600;
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 11px;
+      padding: 6px 14px;
+      border-radius: 4px;
+      letter-spacing: 0.5px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="header">
+      <div class="subtitle">ACTUALIZACIÓN CIENTÍFICA</div>
+      <h1>Biblioteca Clínica Montserrat</h1>
+    </div>
+
+    <div class="content">
+      <p class="intro">
+        Respetado doctor, estas son nuestras suscripciones científicas. Haga clic en el título para explorar el índice del mes o activar alertas:
+      </p>
+
+      <!-- REVISTA 1 -->
+      <details onclick="registrarClic('JAACAP')">
+        <summary>
+          <div class="badge magenta">JAACAP</div>
+          <div class="journal-title">Journal of the American Academy of Child &amp; Adolescent Psychiatry</div>
+        </summary>
+        <div class="toc-box">
+          <p>Sumario - Edición Actual (2026):</p>
+          <ul>
+            <li>Artículo 1: Título del artículo destacado de este mes.</li>
+            <li>Artículo 2: Segundo estudio relevante del número.</li>
+            <li>Artículo 3: Revisión clínica y farmacológica.</li>
+          </ul>
+          <a class="toc-link" href="https://www.jaacap.org/" target="_blank">Ver tabla de contenido completa →</a>
+        </div>
+      </details>
+
+      <!-- REVISTA 2 -->
+      <details onclick="registrarClic('PDPS')">
+        <summary>
+          <div class="badge dark">PDPS</div>
+          <div class="journal-title">Psychodynamic Psychiatry</div>
+        </summary>
+        <div class="toc-box">
+          <p>Sumario - Edición Actual (2026):</p>
+          <ul>
+            <li>Artículo 1: Título del estudio psicodinámico.</li>
+            <li>Artículo 2: Caso clínico y abordaje terapéutico.</li>
+          </ul>
+          <a class="toc-link" href="https://guilfordjournals.com/loi/pdps" target="_blank">Ver tabla de contenido completa →</a>
+        </div>
+      </details>
+
+      <!-- REVISTA 3 -->
+      <details onclick="registrarClic('AJP')">
+        <summary>
+          <div class="badge magenta">AJP</div>
+          <div class="journal-title">The American Journal of Psychiatry</div>
+        </summary>
+        <div class="toc-box">
+          <p>Sumario - Edición Actual (2026):</p>
+          <ul>
+            <li>Artículo 1: Avances en neurobiología y trastornos afectivos.</li>
+            <li>Artículo 2: Guías clínicas actualizadas.</li>
+          </ul>
+          <a class="toc-link" href="https://ajp.psychiatryonline.org/" target="_blank">Ver tabla de contenido completa →</a>
+        </div>
+      </details>
+
+      <!-- REVISTA 4 -->
+      <details onclick="registrarClic('BJP')">
+        <summary>
+          <div class="badge dark">BJP</div>
+          <div class="journal-title">The British Journal of Psychiatry</div>
+        </summary>
+        <div class="toc-box">
+          <p>Sumario - Edición Actual (2026):</p>
+          <ul>
+            <li>Artículo 1: Epidemiología psiquiátrica y salud pública.</li>
+            <li>Artículo 2: Ensayo clínico controlado.</li>
+          </ul>
+          <a class="toc-link" href="https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry" target="_blank">Ver tabla de contenido completa →</a>
+        </div>
+      </details>
+
+      <!-- REVISTA 5 -->
+      <details onclick="registrarClic('JCP')">
+        <summary>
+          <div class="badge magenta">JCP</div>
+          <div class="journal-title">The Journal of Clinical Psychiatry</div>
+        </summary>
+        <div class="toc-box">
+          <p>Sumario - Edición Actual (2026):</p>
+          <ul>
+            <li>Artículo 1: Psicofarmacología clínica aplicada.</li>
+            <li>Artículo 2: Manejo de comorbilidades.</li>
+          </ul>
+          <a class="toc-link" href="https://www.psychiatrist.com/jcp/" target="_blank">Ver tabla de contenido completa →</a>
+        </div>
+      </details>
+
+      <!-- BOTÓN PRINCIPAL -->
+      <div class="cta-container">
+        <a class="cta-button" 
+           onclick="registrarClic('Boton_Solicita_Articulo')"
+           href="https://wa.me/573102236962?text=Hola%20Biblioteca,%20vengo%20de%20la%20Actualización%20Científica%20y%20deseo%20solicitar%20un%20artículo:" 
+           target="_blank">
+          SOLICITA TU ARTÍCULO AQUÍ
+        </a>
+      </div>
+    </div>
+
+    <!-- PIE DE PÁGINA -->
+    <div class="footer">
+      <strong>Biblioteca Clínica Montserrat HQR</strong><br>
+      tu servicio de gestión bibliotecaria 2026<br>
+      🟢 WhatsApp: 3102236962<br>
+      <a class="alert-btn" 
+         onclick="registrarClic('Boton_Alert')"
+         href="https://wa.me/573102236962?text=Hola%20Biblioteca,%20quiero%20activar%20alertas%20de%20revistas" 
+         target="_blank">
+        + ALERT
+      </a>
+    </div>
+  </div>
+
+</body>
+</html>
